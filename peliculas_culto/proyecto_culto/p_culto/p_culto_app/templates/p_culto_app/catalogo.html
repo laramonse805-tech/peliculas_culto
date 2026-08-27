@@ -1,0 +1,17 @@
+{% extends 'p_culto_app/base.html' %}
+{% block title %}Catálogo - Proyecto Culto{% endblock %}
+
+{% block content %}
+<h2>Catálogo de Películas</h2>
+<div class="grid">
+    {% for pelicula in peliculas %}
+    <div class="card">
+        <h4 class="card__title">{{ pelicula.titulo }}</h4>
+        <h6 class="card__meta"><strong>Año:</strong> {{ pelicula.anio }}</h6>
+        <p class="card__text"><strong>Director:</strong> {{ pelicula.director }}</p>
+        <p class="card__text"><strong>Género:</strong> {{ pelicula.genero }}</p>
+        <p class="card__text">{{ pelicula.descripcion }}</p>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

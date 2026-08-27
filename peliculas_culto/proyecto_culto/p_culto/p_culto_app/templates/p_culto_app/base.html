@@ -1,0 +1,45 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Proyecto Culto{% endblock %}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'p_culto_app/css/style.css' %}">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="navbar__inner">
+            <a href="{% url 'inicio' %}" class="navbar__brand">PROYECTO CULTO</a>
+            <div class="navbar__menu">
+                <ul class="navbar__links">
+                    <li><a href="{% url 'inicio' %}">Inicio</a></li>
+                    <li><a href="{% url 'catalogo' %}">Catálogo</a></li>
+                    <li><a href="{% url 'coleccion' %}">Colección</a></li>
+                    <li><a href="{% url 'nosotros' %}">Nosotros</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="reel-divider" aria-hidden="true"></div>
+
+    <main class="site-main">
+        <div class="container">
+            {% block content %}
+            {% endblock %}
+        </div>
+    </main>
+
+    <div class="reel-divider" aria-hidden="true"></div>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Proyecto Culto — Cine Independiente</p>
+    </footer>
+
+</body>
+</html>

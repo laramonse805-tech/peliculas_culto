@@ -1,0 +1,13 @@
+{% extends 'p_culto_app/base.html' %}
+{% block title %}Nosotros - Proyecto Culto{% endblock %}
+{% block content %}
+<div class="about">
+    <h2>Sobre Nosotros</h2>
+    <div class="about__block">
+        <p><strong>Nuestra Historia:</strong> {{ nosotros.historia }}</p>
+    </div>
+    <div class="about__block">
+        <p><strong>Misión:</strong> {{ nosotros.mision }}</p>
+    </div>
+</div>
+{% endblock %}

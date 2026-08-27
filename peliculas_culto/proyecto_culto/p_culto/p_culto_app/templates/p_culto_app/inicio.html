@@ -1,0 +1,12 @@
+{% extends 'p_culto_app/base.html' %}
+{% block title %}Inicio - Proyecto Culto{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <div class="hero__content">
+        <h1>Bienvenido a Proyecto Culto</h1>
+        <p>Explora nuestras películas de culto más queridas.</p>
+        <a href="{% url 'catalogo' %}" role="button">Ver Catálogo</a>
+    </div>
+</div>
+{% endblock %}

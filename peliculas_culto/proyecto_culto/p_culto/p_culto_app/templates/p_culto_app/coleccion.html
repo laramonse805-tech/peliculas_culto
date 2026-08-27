@@ -1,0 +1,14 @@
+{% extends 'p_culto_app/base.html' %}
+{% block title %}Colección - Proyecto Culto{% endblock %}
+
+{% block content %}
+<h2>Nuestras Colecciones</h2>
+<div class="grid">
+    {% for col in colecciones %}
+    <div class="card">
+        <h4 class="card__title">{{ col.titulo }}</h4>
+        <p class="card__text">{{ col.detalle }}</p>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}
